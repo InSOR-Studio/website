@@ -1,20 +1,62 @@
 # logbook:start — managed by logbook/tools/sync
+# OS and editors
 .DS_Store
 Thumbs.db
+desktop.ini
 .vscode/
 .idea/
+*.swp
+*~
+
+# Builds and dependencies
 node_modules/
 dist/
 build/
 .cache/
 .astro/
 .next/
-*.log
+.vercel/
 
-# Secrets
+# Python and tool caches
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.log
+*.tmp
+
+# AI assistant files live only in logbook (rules/repos.md)
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.claude/
+.codex/
+.agents/
+.gemini/
+.cursor/
+.windsurf/
+.continue/
+.serena/
+.aider*
+.mcp.json
+
+# Secrets (rules/security.md)
 .env
 .env.*
 !.env.example
+secrets.*
+!secrets.example.*
 *.pem
 *.key
+*.p8
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.mobileprovision
+credentials*.json
+service-account*.json
+id_rsa*
+id_ecdsa*
+id_ed25519*
 # logbook:end
