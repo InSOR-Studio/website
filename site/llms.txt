@@ -1,0 +1,5 @@
+# InSOR Studio
+
+> InSOR Studio (In Search Of Recognition) is a small indie game studio. The website is a placeholder for now.
+
+- GitHub: https://github.com/InSOR-Studio
