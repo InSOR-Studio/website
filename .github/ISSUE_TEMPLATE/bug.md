@@ -1,16 +1,16 @@
 ---
-name: Bug
-about: Something is broken
+name: Ошибка
+about: Что-то сломано
 labels: bug
 ---
 
-## Steps
+## Шаги
 
 1. 
 
-## Expected
+## Ожидалось
 
-## Actual
+## Получилось
 
-## Build / platform
+## Сборка и платформа
 

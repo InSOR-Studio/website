@@ -1,11 +1,11 @@
-## What
+## Что
 
-<!-- What changes and why. Link the issue: Closes #… -->
+<!-- Что меняется и зачем. Задача: Closes #… -->
 
-## How to check
+## Как проверить
 
-<!-- Scenario or command that shows it works. -->
+<!-- Сценарий или команда, которые показывают, что работает. -->
 
-## Review
+## Ревью
 
-- [ ] Code review done (full / light / not needed — why)
+- [ ] Ревью кода сделано (полное / облегчённое / не нужно — почему)

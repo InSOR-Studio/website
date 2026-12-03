@@ -1,13 +1,13 @@
 ---
-name: Task
-about: Something to build or change
+name: Задача
+about: Что-то сделать или изменить
 labels: feature
 ---
 
-## What
+## Что
 
-## Why
+## Зачем
 
-## Done when
+## Готово, когда
 
 - [ ] 
